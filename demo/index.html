@@ -14,10 +14,8 @@
 <meta property="og:image" content="https://mithraqa.com/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
 <style>
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope.woff2') format('woff2');font-weight:200 800;font-display:swap}
 :root{
   --ink:#fafafa; --muted:#a7a6a6; --nav:#b6b5b5; --strip:#8b8a8a; --gold:#e8c47c; --line:rgba(255,255,255,.09);
   --bg:#050505; --panel:#070707; --panel2:#0c0b09; --pill:#fff; --pill-ink:#050505;
@@ -253,7 +251,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
           <input id="scan-url" name="url" type="text" inputmode="url" autocomplete="url" spellcheck="false" placeholder="https://your-site.com" maxlength="2048" required>
           <button class="pill" id="scan-btn" type="submit">Run real scan</button>
         </div>
-        <label class="consent"><input type="checkbox" id="scan-consent"> <span>I own this site or have permission to test it. MITHRA sends a few ordinary page requests to it (the page, its redirects and the http:// version), no attack payloads.</span></label>
+        <label class="consent"><input type="checkbox" id="scan-consent"> <span>I own this site or have permission to test it, and I agree to the <a href="../terms.html" target="_blank" style="color:inherit;text-decoration:underline">Terms</a>. MITHRA sends a few ordinary page requests to it (the page, its redirects and the http:// version), no attack payloads.</span></label>
       </form>
       <div class="out" id="scan-output" aria-live="polite" aria-busy="false">
         <div class="idle-wrap" id="idle">
@@ -294,7 +292,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 MITHRA</span><span>mithraqa.com</span></div></footer>
+<footer><div class="wrap"><span>© 2026 MITHRA</span><span><a href="../privacy.html">Privacy</a> &nbsp;·&nbsp; <a href="../terms.html">Terms</a></span></div></footer>
 
 <script>
 /*
